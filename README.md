@@ -1,23 +1,32 @@
-# Linguagem R - Exercício "Locadora"
+# 📊 Análise em R — Locadora (Vetores, Data Frame e Frequência)
 
-Bem vindo ao meu repositório! Este, é um repositório em que você poderá encontrar um exercício básico realizado no dia 15/10/2023 com intuito de estudar o uso da linguagem de programação R para análise de dados de um Data Frame criado direto no ambiente de desenvolvimento.
+## 📋 Início
 
-Intenção do exercício e resultados previstos do Projeto:
+| Campo | Informação |
+| :--- | :--- |
+| **Autor da Documentação** | Yan Falcão |
+| **Data de Conclusão** | 2023-10-15 |
+| **Título** | Linguagem R - Exercício "Locadora" |
 
-* Aprender estrutura de dados para linguagem R;
-* Entender como funciona a lógica da IDE "R Studio" e seus componentes;
-* Criar uma tabela para contagem de dados;
-* Plotar um gráfico de barras para demonstrar a frequência dos dados cadastrados.
+## 📝 Resumo
 
-Lembrando que este exercício é meramente teórico/prático afim de desenvolver conhecimento sobre:
+Exercício introdutório em **R** para estruturar vetores, montar um `data.frame` de filmes, gerar tabela de contagem por ano (`table()`) e plotar um gráfico de barras (`barplot()`) no RStudio.
 
-* Linguagem R;
-* Ciência de Dados;
-* Análise de Dados.
+## 🧱 Stack & Estrutura
 
-Cordialmente,
+* **Stack:** R (base), RStudio
+* Script principal com criação dos vetores (`nomefilme`, `ano`, `genero`), `data.frame` (`locadora`) e visualização de frequência por ano
 
-Yan Falcão.
+## 🔍 Principais pontos levantados
 
-Imagem do desenvolvimento realizado abaixo:
+* Construção e inspeção de estruturas básicas em R (vetores e `data.frame` com 4 observações e 3 variáveis).
+* Contagem de ocorrências por ano com `table(locadora$ano)` e representação gráfica em barras.
+* Registro de evolução prática: os prints do RStudio mostram tentativas iniciais de chamada/sintaxe no console até a execução limpa do `barplot()`.
+
+## 🛠️ Programas e outros utilizados
+
+* **RStudio** — IDE usada para edição, console e visualização do painel *Plots*
+* **R (base)** — funções `data.frame()`, `table()` e `barplot()`
+
+## 🖼️ Imagens e Vídeos
 ![Linguagem R - Exercício 1](https://github.com/YanBFalcao/Locadora-Linguagem-R/assets/56008873/1275b46f-3fae-47f0-a52f-11881b1ffd93)
